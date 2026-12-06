@@ -6,3 +6,4 @@ import "../tests/dictionary-fence.test.mjs";
 import "../tests/duplicate-parts.test.mjs";
 import "../tests/interaction.test.mjs";
 import "../tests/route-contract.test.mjs";
+import "../tests/source-credits.test.mjs";
